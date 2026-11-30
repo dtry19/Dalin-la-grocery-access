@@ -1,0 +1,14 @@
+# raw data (download links are in the README)
+*.csv
+*.txt
+Households by vehicles/
+LA County Population/
+Median Income/
+Owners vs renters/
+SNAP eligibility/
+untitled folder/
+# generated files
+grocery.duckdb
+output/
+.DS_Store
+.ipynb_checkpoints/
